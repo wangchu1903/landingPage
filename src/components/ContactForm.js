@@ -155,7 +155,7 @@ const ContactForm = () => {
           </AddressItem>
           <AddressItem>
             <Icon src={Phone} />
-            <Text>977-01-4917563</Text>
+            <Text>977-9803645362</Text>
 
             <Text>977-9808103846</Text>
 
